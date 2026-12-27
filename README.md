@@ -1,5 +1,9 @@
 # **Hello World**
 
+> **Retired.** This demonstration package is retired and no longer maintained. Existing versions remain available for compatibility. For new projects, use console.log directly.
+>
+> [npm package](https://www.npmjs.com/package/@sp-packages/hello-world) · Final release **v1.2.8**. The original documentation follows for reference.
+
 <p align="center"><i>A lightweight CLI tool that prints "Hello, World!"</i></p>
 
 <p align="center">
